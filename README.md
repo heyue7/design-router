@@ -1,5 +1,27 @@
 # design-router
 
+## Agent Install Prompt
+
+Use this prompt when you want another Claude/Agent instance to install `design-router` from a downloaded package:
+
+```text
+Help me install this `design-router` package with the following layout:
+
+- Install the skill itself globally
+- Install design assets per project under `.sff/`
+
+Requirements:
+1. Put the skill at `~/.claude/skills/design-router/SKILL.md`
+2. Do not install the design assets globally
+3. For the current project, install the bundled design assets into `.sff/designs/`
+4. If the package includes a helper install script, use it when appropriate
+5. After installation, tell me which files were placed globally and which files were placed in the project
+
+Target behavior:
+- skill runtime location: `~/.claude/skills/design-router/`
+- project design assets location: `<current-project>/.sff/designs/`
+```
+
 A distributable Claude skill package for routing UI and page design work to one primary design reference source.
 
 ## Attribution
