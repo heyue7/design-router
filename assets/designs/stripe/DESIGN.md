@@ -1,0 +1,4 @@
+# stripe
+
+Installed placeholder for stripe design reference.
+Replace this file with the fetched or curated DESIGN.md source for stripe.
